@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Manchester United vs Brentford
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="English Premier League",Manchester United vs Brentford
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="English Premier League",Leeds United vs Coventry City
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Bundesliga",Hamburger SV vs FC Bayern Munich
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Malaga vs Athletic Club
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Bundesliga",1. FSV Mainz 05 vs 1. FC Union Berlin
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Bundesliga",FC Köln vs SV 07 Elversberg
+#EXTINF:-1 group-title="Argentina Division 1",Velez Sarsfield vs CA Independiente
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Bundesliga",SC Paderborn 07 vs Schalke 04
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Queens Park Rangers vs Sheffield United
+#EXTINF:-1 group-title="Brazilian Serie A",Botafogo - RJ vs Bahia - BA
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="English Football League Championship",West Ham United vs Stoke City
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Portuguese Primeria Liga",FC Arouca vs Rio Ave
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="French Ligue 1",Angers SCO vs RC Lens
+#EXTINF:-1 group-title="Mexico Liga MX",Club America vs Rayados de Monterrey
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Korean K League 1",Ulsan HD FC vs Jeonbuk Hyundai Motors
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Nagoya Grampus vs Avispa Fukuoka
 https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Kawasaki Frontale vs Gamba Osaka
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Machida Zelvia vs Tokyo Verdy
+https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Korean K League 1",Incheon United Club vs Gangwon FC
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Arema FC vs Persebaya Surabaya
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Russian Premier League",FC Orenburg vs Rodina Moscow
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",XM Hai Phong FC vs The Cong-Viettel
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="English Premier League",Everton vs Liverpool
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="English Premier League",Sunderland vs Tottenham Hotspur
+https://live2.zktsva.app/live/294335.m3u8
