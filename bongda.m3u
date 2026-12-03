@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Spanish La Liga",Real Sociedad vs Real Madrid
+#EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Fulham
 https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="DFB Pokal",Bayer 04 Leverkusen vs RB Leipzig
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="DFB Pokal",1. FC Kaiserslautern vs SC Freiburg
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="English Premier League",Chelsea vs Crystal Palace
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="English Premier League",Hull City vs Nottingham Forest
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="English Premier League",Liverpool vs Sunderland
+#EXTINF:-1 group-title="Coppa Italia",Juventus vs Sassuolo
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="English Premier League",Manchester City vs Leeds United
+#EXTINF:-1 group-title="Copa del Rey",SD Amorebieta vs CA Osasuna
 https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="DFB Pokal",Eintracht Frankfurt vs Borussia Dortmund
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Coppa Italia",Como vs Cremonese
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="English Premier League",Bournemouth AFC vs Brighton Hove Albion
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",FC Barcelona vs Atletico Madrid
+#EXTINF:-1 group-title="Copa del Rey",CD Atletico Paso vs Sevilla FC
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Brazilian Serie A",Santos FC - SP vs Botafogo - RJ
+#EXTINF:-1 group-title="Uruguay Primera Division",Liverpool URU vs CA Penarol
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Uzbekistan Super League",Navbahor Namangan vs FK Kokand 1912
+#EXTINF:-1 group-title="Honduras Primera Division",Estrella Roja vs Real Espana
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Mexico Liga MX",Rayados de Monterrey vs Club Deportivo Guadalajara
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",FC Tokyo vs Kawasaki Frontale
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Thep Xanh Nam Dinh FC
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Thai League 1",Rayong FC vs Sukhothai FC
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Qatar Stars League",Al-Shahaniya Sports Club vs Al-Gharafa Sports Club
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="FIFA U17 World Cup",Mali U17 vs Venezuela U17
+https://live2.zktsva.app/live/301238.m3u8
