@@ -1,28 +1,26 @@
 #EXTM3U
-#EXTINF:-1 group-title="Japanese J1 League",FC Tokyo vs Kawasaki Frontale
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Aus Champ",Preston Lions vs Sydney United 58 FC
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Thep Xanh Nam Dinh FC
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Indian Super League",Odisha FC vs Bengaluru FC
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Thai League 1",Rayong FC vs Sukhothai FC
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan Sepakbola Indonesia Jakarta
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Lebanese Premier League",Shabab Al Ghazieh vs Tadamon SC Sour
+#EXTINF:-1 group-title="Bundesliga",FC Bayern Munich vs SC Paderborn 07
 https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Neom SC vs Al Kholood
+#EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Qadsiah
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Dubai United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Al Khaleej vs Al Ittihad
+#EXTINF:-1 group-title="Norwegian Eliteserien",Molde vs Viking
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Qatar Stars League",Al-Shahaniya Sports Club vs Al-Gharafa Sports Club
+#EXTINF:-1 group-title="Netherlands Eredivisie",SC Telstar vs Groningen
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="FIFA U17 World Cup",Mali U17 vs Venezuela U17
+#EXTINF:-1 group-title="Italian Serie A",Bologna vs AS Roma
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="French Ligue 1",Toulouse FC vs Paris Saint Germain
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Sheffield United vs West Ham United
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Deportivo Alavés vs RCD Espanyol de Barcelona
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Paraguayan Primera Division",Club Guaraní vs Club Sportivo Trinidense
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Korean K League 1",FC Anyang vs Gwangju Football Club
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",V-Varen Nagasaki vs Shimizu S-Pulse
+https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="English Premier League",Chelsea vs Liverpool
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 group-title="English Premier League",Chelsea vs Liverpool
