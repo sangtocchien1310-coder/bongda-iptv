@@ -1,29 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Australia A-League",Western Sydney Wanderers FC vs Perth Glory
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Russian Premier League",Akron Togliatti vs FC Orenburg
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Hoang Anh Gia Lai vs Dong Nai
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Bac Ninh vs Hong Linh Ha Tinh
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="German Bundesliga 2",Karlsruher SC vs Holstein Kiel
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="English Premier League",Chelsea vs Liverpool
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="English Premier League",Chelsea vs Liverpool
-https://live2.zktsva.app/live/097815.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Middlesbrough vs Derby County
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Bristol City vs Swansea City
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Racing Santander vs RC Deportivo
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Monza vs Como
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Bundesliga",RB Leipzig vs 1. FSV Mainz 05
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="English Premier League",Nottingham Forest vs Brighton Hove Albion
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Villarreal CF vs Real Sociedad
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Bundesliga",Eintracht Frankfurt vs SV Werder Bremen
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Napoli vs Lecce
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="French Ligue 1",RC Lens vs Havre Athletic Club
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="French Ligue 1",Paris FC vs Le Mans
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="English Premier League",Brentford vs Manchester City
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",FC Barcelona vs RC Celta
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Categoría Primera A",Atletico Bucaramanga vs Millonarios
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Adelaide United
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Australia A-League",Sydney FC vs Melbourne Victory
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Kashiwa Reysol vs Avispa Fukuoka
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Italian Serie A",Genoa vs Torino
 https://live2.zktsva.app/live/304565.m3u8
