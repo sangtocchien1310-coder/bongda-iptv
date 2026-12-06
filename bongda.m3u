@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="United States Major League Soccer",New England Revolution vs Columbus Crew
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Adelaide United
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Australia A-League",Sydney FC vs Melbourne Victory
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Kashiwa Reysol vs Avispa Fukuoka
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Machida Zelvia vs Okayama
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Persebaya Surabaya vs Persib Bandung
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Turkish U19 A2 League",Erzurum BB U19 vs Kocaelispor U19
@@ -23,5 +13,15 @@ https://live2.zktsva.app/live/289650.m3u8
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Italian Serie A",Genoa vs Torino
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Russian Premier League",Fakel Voronezh vs FK Rostov
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Burnley vs Preston North End
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",Hanoi FC vs XM Hai Phong FC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",CA Osasuna vs Elche CF
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Spanish La Liga",Athletic Club vs Real Madrid
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="FIFA U17 World Cup",Spain U17 vs Argentina U17
+https://live2.zktsva.app/live/432017.m3u8
