@@ -1,21 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Nottingham Forest vs Brighton Hove Albion
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Villarreal CF vs Real Sociedad
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Bundesliga",Eintracht Frankfurt vs SV Werder Bremen
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Napoli vs Lecce
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="French Ligue 1",RC Lens vs Havre Athletic Club
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="French Ligue 1",Paris FC vs Le Mans
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="English Premier League",Brentford vs Manchester City
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",FC Barcelona vs RC Celta
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="Categoría Primera A",Atletico Bucaramanga vs Millonarios
+#EXTINF:-1 group-title="United States Major League Soccer",New England Revolution vs Columbus Crew
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Adelaide United
 https://live2.zktsva.app/live/306290.m3u8
@@ -23,5 +7,21 @@ https://live2.zktsva.app/live/306290.m3u8
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 group-title="Japanese J1 League",Kashiwa Reysol vs Avispa Fukuoka
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Machida Zelvia vs Okayama
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Persebaya Surabaya vs Persib Bandung
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Turkish U19 A2 League",Erzurum BB U19 vs Kocaelispor U19
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",Song Lam Nghe An vs CLB Thanh Hoa
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",Ninh Binh FC vs Cong An Ha Noi FC
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Chinese FA Cup",Shanghai Port vs Yunnan Yukun
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Netherlands Eredivisie",SC Heerenveen vs SC Cambuur Leeuwarden
+https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Italian Serie A",Genoa vs Torino
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Athletic Club vs Real Madrid
+https://live2.zktsva.app/live/126492.m3u8
