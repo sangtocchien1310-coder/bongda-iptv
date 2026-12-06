@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Indonesian Super League",Persebaya Surabaya vs Persib Bandung
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Turkish U19 A2 League",Erzurum BB U19 vs Kocaelispor U19
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Song Lam Nghe An vs CLB Thanh Hoa
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Ninh Binh FC vs Cong An Ha Noi FC
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Chinese FA Cup",Shanghai Port vs Yunnan Yukun
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Netherlands Eredivisie",SC Heerenveen vs SC Cambuur Leeuwarden
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Genoa vs Torino
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Russian Premier League",Fakel Voronezh vs FK Rostov
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Burnley vs Preston North End
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Hanoi FC vs XM Hai Phong FC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",CA Osasuna vs Elche CF
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Athletic Club vs Real Madrid
+#EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Arsenal
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Juventus vs Udinese
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Getafe vs Valencia CF
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Bundesliga",SV 07 Elversberg vs VfB Stuttgart
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="French Ligue 1",Stade Rennais FC vs Stade Brestois 29
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Danish Superliga",AC Horsens vs FC Copenhagen
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Spanish Segunda Division",AD Ceuta vs Albacete Balompié SAD
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Portuguese Primeria Liga",Estoril vs Vitoria Guimaraes
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Italian Serie A",AC Milan vs Parma
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Atletico Madrid vs Real Betis
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs San Jose Earthquakes
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Kholood
+https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="FIFA U17 World Cup",Spain U17 vs Argentina U17
 https://live2.zktsva.app/live/432017.m3u8
