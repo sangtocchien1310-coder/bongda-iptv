@@ -1,26 +1,24 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Arsenal
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Juventus vs Udinese
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Getafe vs Valencia CF
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Bundesliga",SV 07 Elversberg vs VfB Stuttgart
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="French Ligue 1",Stade Rennais FC vs Stade Brestois 29
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Danish Superliga",AC Horsens vs FC Copenhagen
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Spanish Segunda Division",AD Ceuta vs Albacete Balompié SAD
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Portuguese Primeria Liga",Estoril vs Vitoria Guimaraes
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Italian Serie A",AC Milan vs Parma
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Atletico Madrid vs Real Betis
-https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs San Jose Earthquakes
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="CONCACAF Central American Cup",LD Alajuelense vs CS Cartagines
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Argentina Division 1",CA Rosario Central vs Boca Juniors
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Mexico Liga MX",Club Deportivo Guadalajara vs Rayados de Monterrey
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Indonesian Championship",Persiku Kudus vs Sumsel United
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Myanmar Professional League",Dagon Star United vs Chinland FC
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Azerbaijan Premier League",Araz Nakhchivan vs Qarabag
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",SHB Da Nang vs The Cong-Viettel
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Serbian Mozzart Bet Superliga",Radnicki Nis vs FK IMT Belgrad
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Zulfi vs Damac
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Kholood
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="FIFA U17 World Cup",Spain U17 vs Argentina U17
