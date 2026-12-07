@@ -1,14 +1,8 @@
 #EXTM3U
-#EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs San Jose Earthquakes
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="CONCACAF Central American Cup",LD Alajuelense vs CS Cartagines
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Argentina Division 1",CA Rosario Central vs Boca Juniors
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Mexico Liga MX",Club Deportivo Guadalajara vs Rayados de Monterrey
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Indonesian Championship",Persiku Kudus vs Sumsel United
-https://live2.zktsva.app/live/294335.m3u8
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Indonesian Championship",Rans Nusantara FC vs Barito Putera
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Myanmar Professional League",Dagon Star United vs Chinland FC
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Azerbaijan Premier League",Araz Nakhchivan vs Qarabag
@@ -17,9 +11,17 @@ https://live2.zktsva.app/live/303098.m3u8
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Serbian Mozzart Bet Superliga",Radnicki Nis vs FK IMT Belgrad
 https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Thai League 1",PT Prachuap FC vs BG Pathum United
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al Zulfi vs Damac
-https://live2.zktsva.app/live/289650.m3u8
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="FIFA U17 World Cup",Japan U17 vs France U17
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Kholood
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Hajer vs Al Wehda Mecca
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="FIFA U17 World Cup",Spain U17 vs Argentina U17
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="UEFA Champions League",FC Barcelona vs Manchester City
+https://live2.zktsva.app/live/126492.m3u8
