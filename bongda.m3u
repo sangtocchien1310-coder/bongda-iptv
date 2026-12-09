@@ -1,10 +1,8 @@
 #EXTM3U
-#EXTINF:-1 group-title="Categoría Primera A",America de Cali vs Atletico Bucaramanga
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Categoría Primera A",Millonarios vs Deportivo Cali
-https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Arema FC vs Java United F.C.
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",PSIM Yogyakarta vs PSS Sleman
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Japanese Emperor's Cup",Gamba Osaka vs Urawa Red Diamonds
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Japanese Emperor's Cup",Kashiwa Reysol vs Okayama
@@ -17,6 +15,8 @@ https://live2.zktsva.app/live/306290.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Tampines Rovers FC vs Cong An Ho Chi Minh City
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Thai League Cup",Nakhon Pathom FC vs Ayutthaya United
+https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Ratchaburi FC vs Manila Digger FC
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Indian League Division 1",Mohammedan SC vs Samaleshwari SC
