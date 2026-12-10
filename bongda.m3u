@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="International Friendly",Peru vs Panama
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Categoría Primera A",Atletico Nacional Medellin vs Deportiva Once Caldas
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs Deportivo Saprissa
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Thai League Cup",Udon Banjan United vs Rayong FC
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Azerbaijan First Division",Al Shimali vs FK MOIK Baku
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Lion City Sailors vs Persib Bandung
@@ -19,7 +11,17 @@ https://live2.zktsva.app/live/301263.m3u8
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Riyadh
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Riyadh
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Indian Super League",Chennaiyin FC vs Churchill Brothers
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Azerbaijan First Division",Qarabag Khankendi vs Cebrayil
 https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="FIFA U17 World Cup",France U17 vs Italy U17
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="UEFA Europa League",Marseille vs RC Celta
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="English Premier League",Liverpool vs Leeds United
+https://live2.zktsva.app/live/126492.m3u8
