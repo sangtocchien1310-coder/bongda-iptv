@@ -1,25 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs St. Louis City SC
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Nagoya Grampus vs Mito Hollyhock
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Urawa Red Diamonds vs Kawasaki Frontale
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Avispa Fukuoka vs FC Tokyo
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Australia W-League",Central Coast Mariners Women vs Brisbane Roar Women
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Java United F.C. vs Persatuan Sepakbola Makassar
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",CLB Thanh Hoa vs Cong An Ho Chi Minh City
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Lazio vs AS Roma
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="German Bundesliga 2",VfL Bochum 1848 vs 1. FC Heidenheim 1846
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Turkish Super League",Goztepe vs Konyaspor
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="English Premier League",Arsenal vs Bournemouth AFC
+#EXTINF:-1 group-title="English Premier League",Crystal Palace vs Manchester United
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Real Sociedad vs Getafe
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Bundesliga",SV Werder Bremen vs Bayer 04 Leverkusen
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Netherlands Eredivisie",AFC Ajax vs SC Cambuur Leeuwarden
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Belgian Pro League",KAA Gent vs Sint-Truidense
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Napoli vs AC Milan
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="French Ligue 1",Lyon vs Marseille
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Real Madrid vs CA Osasuna
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Categoría Primera A",Independiente Santa Fe vs Atletico Bucaramanga
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Guatemala Liga Nacional",Antigua GFC vs Xelaju MC
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Mexico Liga MX",Club Deportivo Guadalajara vs Cruz Azul
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Tai vs Al Najma(KSA)
 https://live2.zktsva.app/live/304565.m3u8
