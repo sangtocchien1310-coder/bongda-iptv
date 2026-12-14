@@ -1,25 +1,23 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Crystal Palace vs Manchester United
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Real Sociedad vs Getafe
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Bundesliga",SV Werder Bremen vs Bayer 04 Leverkusen
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Netherlands Eredivisie",AFC Ajax vs SC Cambuur Leeuwarden
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Belgian Pro League",KAA Gent vs Sint-Truidense
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Napoli vs AC Milan
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="French Ligue 1",Lyon vs Marseille
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Real Madrid vs CA Osasuna
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Categoría Primera A",Independiente Santa Fe vs Atletico Bucaramanga
+#EXTINF:-1 group-title="Indonesian Super League",Persita Tangerang vs Bhayangkara Presisi Indonesia FC
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Guatemala Liga Nacional",Antigua GFC vs Xelaju MC
+#EXTINF:-1 group-title="Indonesian Super League",PSIM Yogyakarta vs Arema FC
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Myanmar Professional League",Yangon United vs Shan United
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Indian League Division 1",Rajasthan United FC vs FC Bengaluru United
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Thai League 2",BEC Tero Sasana vs Chiangmai United FC
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Mexico Liga MX",Club Deportivo Guadalajara vs Cruz Azul
+#EXTINF:-1 group-title="Indonesian Super League",Persatuan sepak bola Indonesia Kediri vs Persatuan Sepakbola Indonesia Jepara
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Lebanese Premier League",Tripoli Sporting Club vs Al Nejmeh SC
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Saqer vs Al Zulfi
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Tai vs Al Najma(KSA)
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Azerbaijan Premier League",Turan Tovuz vs Araz Nakhchivan
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",ZED FC vs Petrojet
+https://live2.zktsva.app/live/300523.m3u8
