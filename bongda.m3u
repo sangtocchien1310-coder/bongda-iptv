@@ -1,23 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="Indonesian Super League",Persita Tangerang vs Bhayangkara Presisi Indonesia FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",PSIM Yogyakarta vs Arema FC
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Myanmar Professional League",Yangon United vs Shan United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Indian League Division 1",Rajasthan United FC vs FC Bengaluru United
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Thai League 2",BEC Tero Sasana vs Chiangmai United FC
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Persatuan sepak bola Indonesia Kediri vs Persatuan Sepakbola Indonesia Jepara
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Lebanese Premier League",Tripoli Sporting Club vs Al Nejmeh SC
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Saqer vs Al Zulfi
+#EXTINF:-1 group-title="Australia A-League",Adelaide United vs Brisbane Roar
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Tai vs Al Najma(KSA)
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Azerbaijan Premier League",Turan Tovuz vs Araz Nakhchivan
+#EXTINF:-1 group-title="Italian Campionato Primavera 1",Genoa U20 vs Cagliari U20
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Portuguese U23 League",Farense U23 vs Felgueiras U23
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Lebanese Premier League",Al-Abbassieh FC vs Tadamon SC Sour
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",ZED FC vs Petrojet
+#EXTINF:-1 group-title="Lebanese Premier League",Shabab Al Sahel SC vs Al Akhaa Al Ahli SC Aley
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Bukayriyah vs Jeddah Sports Club
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Damac vs Al-Raed SFC
 https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Italian Campionato Primavera 1",Monza U20 vs Empoli Youth
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Indian League Division 1",Nagaland vs Sreenidi Deccan
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Al Hazem vs Al Qadsiah
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Portuguese U23 League",Academico Viseu U23 vs Rio Ave U23
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Al Ahli SC vs Al Ettifaq
+https://live2.zktsva.app/live/301238.m3u8
