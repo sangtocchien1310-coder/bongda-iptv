@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Coppa Italia",Napoli vs Fiorentina
-https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Categoría Primera A",Atletico Bucaramanga vs Independiente Santa Fe
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Persatuan Sepakbola Makassar vs Garudayaksa FC
@@ -15,6 +13,8 @@ https://live2.zktsva.app/live/307240.m3u8
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Indian Super League",Mumbai City FC vs Mohun Bagan Super Giant
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Persib Bandung vs Johor Darul Ta'zim FC
+https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Preah Khan Reach Svay Rieng FC vs Lion City Sailors
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Dewa United FC vs Isenmulang Kalteng
