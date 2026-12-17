@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Categoría Primera A",Atletico Bucaramanga vs Independiente Santa Fe
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Persatuan Sepakbola Makassar vs Garudayaksa FC
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Vietnam National Champion League",CLB Thanh Hoa vs Hanoi FC
@@ -9,6 +7,8 @@ https://live2.zktsva.app/live/301238.m3u8
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Azerbaijan Premier League",Sabah Baku vs Sumgayit FK
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Vietnam National Champion League",Hong Linh Ha Tinh vs Ninh Binh FC
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Asean Club Championship Shopee Cup",Shan United vs Port FC
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Indian Super League",Mumbai City FC vs Mohun Bagan Super Giant
