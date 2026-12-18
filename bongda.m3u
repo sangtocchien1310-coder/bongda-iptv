@@ -1,26 +1,26 @@
 #EXTM3U
-#EXTINF:-1 group-title="Romanian Super Liga",Farul Constanta vs Arges
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Jordan Cup",Al-Salt vs Al-Faisaly Amman
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Qatar-UAE Super Cup",Al-Ain FC vs Al-Sadd Sports Club
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Kuwaiti Premier League",Al Kuwait SC vs Kazma
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Turkish Super League",Amedspor vs Goztepe
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Turkish Super League",Kasimpasa vs Fenerbahce
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Coupe de France",OGC Nice vs Toulouse FC
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Frosinone vs Lazio
-https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Bundesliga",FC Bayern Munich vs SV Werder Bremen
 https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Lecce vs Inter Milan
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="English Football League Championship",West Bromwich Albion vs Sheffield United
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs New England Revolution
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",JEF United Ichihara Chiba vs Cerezo Osaka
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Auckland FC
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Mito Hollyhock vs FC Tokyo
+https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Japanese J1 League",V-Varen Nagasaki vs Urawa Red Diamonds
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Australia A-League",Brisbane Roar vs Western Sydney Wanderers FC
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",Kawasaki Frontale vs Kashiwa Reysol
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="English Premier League",Brentford vs Newcastle United
+https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="English Premier League",Manchester City vs Hull City
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
