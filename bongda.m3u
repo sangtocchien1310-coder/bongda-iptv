@@ -1,25 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Vietnam National First Class League",Binh Minh Sai Gon vs PVF-CAND FC
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Vietnam National First Class League",Quy Nhon United vs Xuan Thien Phu Tho
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Bali United vs PSIM Yogyakarta
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Persita Tangerang vs Persebaya Surabaya
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Indonesian Championship",Semen Padang vs PSGC Ciamis
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",The Cong-Viettel vs Hoang Anh Gia Lai
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Division 1 Group A",Al-Hamriyah vs Emirates Club
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Al Khaleej vs Diraiyah
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Jordan Cup",Hay Al‑Amir Hasan vs Al-Ramtha SC
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Kuwaiti Premier League",Al Qadisiya SC vs Al-Sahel
-https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Romanian Super Liga",Farul Constanta vs Arges
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Jordan Cup",Al-Salt vs Al-Faisaly Amman
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Qatar-UAE Super Cup",Al-Ain FC vs Al-Sadd Sports Club
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Kuwaiti Premier League",Al Kuwait SC vs Kazma
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Turkish Super League",Amedspor vs Goztepe
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Turkish Super League",Kasimpasa vs Fenerbahce
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Coupe de France",OGC Nice vs Toulouse FC
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Frosinone vs Lazio
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Bundesliga",FC Bayern Munich vs SV Werder Bremen
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="United States Major League Soccer",Vancouver Whitecaps vs New England Revolution
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Japanese J1 League",V-Varen Nagasaki vs Urawa Red Diamonds
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="English Premier League",Manchester City vs Hull City
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
+https://live2.zktsva.app/live/432017.m3u8
