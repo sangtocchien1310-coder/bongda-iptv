@@ -1,26 +1,26 @@
 #EXTM3U
-#EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Auckland FC
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",JEF United Ichihara Chiba vs Cerezo Osaka
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Mito Hollyhock vs FC Tokyo
+#EXTINF:-1 group-title="Turkish Super League",Konyaspor vs Eyupspor
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",V-Varen Nagasaki vs Urawa Red Diamonds
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Vissel Kobe vs Yokohama F. Marinos
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Kashima Antlers vs Tokyo Verdy
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Australia A-League",Brisbane Roar vs Western Sydney Wanderers FC
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Gamba Osaka vs Machida Zelvia
+#EXTINF:-1 group-title="Vietnam National First Class League",Khatoco Khanh Hoa vs Van Hien University
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Australia W-League",Perth Glory Women vs WS Wanderers Women
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Japanese J1 League",Kawasaki Frontale vs Kashiwa Reysol
-https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Vietnam National First Class League",Thep Can Tho vs Huda Hue
 https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Vietnam National First Class League",Hung Yen vs Ho Chi Minh City
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="German Bundesliga 2",Karlsruher SC vs Dynamo Dresden
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="German Bundesliga 2",VfL Wolfsburg vs Arminia Bielefeld
+https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="English Premier League",Brentford vs Newcastle United
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Birmingham City vs West Ham United
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Sevilla FC vs Racing Santander
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Turkish Super League",İstanbul Başakşehir FK vs Erzurumspor FK
+https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="English Premier League",Manchester City vs Hull City
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
