@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Manchester City vs Hull City
+#EXTINF:-1 group-title="Spanish La Liga",FC Barcelona vs Real Sociedad
 https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="English Premier League",Leeds United vs Fulham
+#EXTINF:-1 group-title="Italian Serie A",AS Roma vs Juventus
 https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="English Premier League",Bournemouth AFC vs Coventry City
+#EXTINF:-1 group-title="Coupe de France",Saint-Pierre Milizac vs Paris Saint Germain
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Valencia CF vs RCD Espanyol de Barcelona
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Turkish Super League",Galatasaray vs Alanyaspor
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Norwich City vs Wolverhampton Wanderers
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Southampton vs Blackburn Rovers
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Italian Serie A",AC Milan vs Como
+#EXTINF:-1 group-title="German Bundesliga 2",VfL Bochum 1848 vs 1. FC Magdeburg
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Coupe de France",Voltigeurs Chateaubriant vs Stade Brestois 29
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Coupe de France",Racing Club de France vs Havre Athletic Club
-https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Colombian Copa BetPlay DIMAYOR",Deportiva Once Caldas vs America de Cali
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Honduras Primera Division",CD Olimpia vs Marathon
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Japanese Women's Empresss Cup",Albirex Niigata Ladies Women vs Nojima Stella Kanagawa Sagamihara Women
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Borneo FC Samarinda
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Arema FC vs Persib Bandung
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Malaysian Super League",Kuching City FC vs Selangor FC
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Turkish Super League",Genclerbirligi S.K. vs Corum FK
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Fiorentina vs Bologna
+https://live2.zktsva.app/live/300523.m3u8
 #EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
 https://live2.zktsva.app/live/432017.m3u8
