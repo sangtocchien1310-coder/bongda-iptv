@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Turkish Super League",Konyaspor vs Eyupspor
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Vietnam National First Class League",Khatoco Khanh Hoa vs Van Hien University
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Australia W-League",Perth Glory Women vs WS Wanderers Women
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Vietnam National First Class League",Thep Can Tho vs Huda Hue
-https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Vietnam National First Class League",Hung Yen vs Ho Chi Minh City
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="German Bundesliga 2",Karlsruher SC vs Dynamo Dresden
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="German Bundesliga 2",VfL Wolfsburg vs Arminia Bielefeld
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="English Premier League",Brentford vs Newcastle United
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Birmingham City vs West Ham United
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Spanish La Liga",Sevilla FC vs Racing Santander
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Turkish Super League",İstanbul Başakşehir FK vs Erzurumspor FK
-https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="English Premier League",Manchester City vs Hull City
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="English Premier League",Leeds United vs Fulham
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="English Premier League",Bournemouth AFC vs Coventry City
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",Valencia CF vs RCD Espanyol de Barcelona
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Turkish Super League",Galatasaray vs Alanyaspor
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Norwich City vs Wolverhampton Wanderers
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Southampton vs Blackburn Rovers
+https://live2.zktsva.app/live/300523.m3u8
+#EXTINF:-1 group-title="Italian Serie A",AC Milan vs Como
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Coupe de France",Voltigeurs Chateaubriant vs Stade Brestois 29
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Coupe de France",Racing Club de France vs Havre Athletic Club
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Honduras Primera Division",CD Olimpia vs Marathon
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Turkish Super League",Genclerbirligi S.K. vs Corum FK
+https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
 https://live2.zktsva.app/live/432017.m3u8
