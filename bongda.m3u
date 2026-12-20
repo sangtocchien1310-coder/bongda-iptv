@@ -1,27 +1,29 @@
 #EXTM3U
-#EXTINF:-1 group-title="Australia A-League",Adelaide United vs Newcastle Jets
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Borneo FC Samarinda
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Arema FC vs Persib Bandung
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Malaysian Super League",Kuching City FC vs Selangor FC
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Turkish Super League",Genclerbirligi S.K. vs Corum FK
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Dong Nai vs Song Lam Nghe An
+#EXTINF:-1 group-title="English Premier League",Brighton Hove Albion vs Ipswich Town
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Italian Serie A",Fiorentina vs Bologna
+#EXTINF:-1 group-title="English Premier League",Nottingham Forest vs Everton
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="English Premier League",Sunderland vs Crystal Palace
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Spanish La Liga",RC Celta vs Atletico Madrid
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Venezia vs Monza
 https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="Scottish Premiership",Aberdeen F.C. vs Celtic FC
-https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Torino vs Cagliari
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Bundesliga",SC Freiburg vs VfB Stuttgart
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Netherlands Eredivisie",Feyenoord vs FC Twente Enschede
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Coupe de France",Lyon vs Nancy
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="English Premier League",Sunderland vs Crystal Palace
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="English Premier League",Nottingham Forest vs Everton
-https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Coupe de France",Paris FC vs Sochaux
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Scottish Premiership",Rangers F.C. vs Heart of Midlothian F.C.
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="English Premier League",Arsenal vs Manchester United
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Romanian Super Liga",CS Universitatea Craiova vs FC Otelul Galati
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United
+https://live2.zktsva.app/live/931452.m3u8
