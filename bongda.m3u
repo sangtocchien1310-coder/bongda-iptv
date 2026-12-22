@@ -1,25 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="Turkish Cup",İstanbul Başakşehir FK vs Bursaspor
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Adana 01 FK vs Amedspor
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Azerbaijan Premier League",Sumgayit FK vs FK Kapaz Ganca
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Portuguese U23 League",Famalicao U23 vs Academico Viseu U23
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Abou Qir Fertilizers SC vs Wadi Degla SC
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Asyut Petroleum vs Enppi
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Jeddah Sports Club vs Al-Anwar Club
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Oman Professional League",Al-Msnaa vs Al Seeb SC
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="EA SPORTS FC Supercup",Inter Milan vs Lazio
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Portuguese Primeria Liga",Sporting CP vs Estoril
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Mexico Liga MX Femenil",Club America Women vs Monterrey Women
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Madura United vs Persita Tangerang
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Bandirmaspor vs Genclerbirligi S.K.
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Japanese Emperor's Cup",Yokohama FC vs Yokohama F. Marinos
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Sivasspor vs Samsunspor
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Hatta vs Dubai United
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ittihad Kalba FC vs Baniyas Club
+https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
 https://live2.zktsva.app/live/294335.m3u8
