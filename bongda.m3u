@@ -1,23 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="Indonesian Super League",Dewa United FC vs Bali United
+#EXTINF:-1 group-title="Turkish Cup",İstanbul Başakşehir FK vs Bursaspor
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Java United F.C. vs PSS Sleman
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",PSIM Yogyakarta vs Garudayaksa FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Vietnam National Champion League",Hoang Anh Gia Lai vs Hong Linh Ha Tinh
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Thai League 1",Rayong FC vs Sisaket United
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Indian Super League",Bengaluru FC vs Minerva Punjab
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Konyaspor vs Umraniyespor
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United
+#EXTINF:-1 group-title="Turkish Cup",Adana 01 FK vs Amedspor
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta
+#EXTINF:-1 group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Azerbaijan Premier League",Sumgayit FK vs FK Kapaz Ganca
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Jandal
+#EXTINF:-1 group-title="Portuguese U23 League",Famalicao U23 vs Academico Viseu U23
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Abou Qir Fertilizers SC vs Wadi Degla SC
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Oman Professional League",Samail vs Oman Club
+#EXTINF:-1 group-title="Egyptian Premier League",Asyut Petroleum vs Enppi
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Jeddah Sports Club vs Al-Anwar Club
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Oman Professional League",Al-Msnaa vs Al Seeb SC
 https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="EA SPORTS FC Supercup",Inter Milan vs Lazio
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
+https://live2.zktsva.app/live/294335.m3u8
