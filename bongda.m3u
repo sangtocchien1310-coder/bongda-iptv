@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Hajer vs Damac
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Al Masry vs El Gounah
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Greek Cup",AE Kifisias vs Kalamata F.C
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Greek Cup",OFI Crete FC vs Asteras Aktor
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon
+#EXTINF:-1 group-title="Liga Portugal 2",CD Tondela vs SL Benfica B
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Greek Cup",PAOK Saloniki vs AEL Larisa
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Galatasaray vs Musspor
-https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Azerbaijan First Division",Karvan Evlakh vs Sabail FC
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Azerbaijan First Division",Baku Sporting FK vs Cebrayil
+https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR)
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Goztepe vs Corum FK
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Ittihad Alexandria SC vs ZED FC
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Bournemouth AFC
 https://live2.zktsva.app/live/126492.m3u8
