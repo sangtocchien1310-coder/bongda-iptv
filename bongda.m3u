@@ -1,25 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Indonesian Super League",Madura United vs Persita Tangerang
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Bandirmaspor vs Genclerbirligi S.K.
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Japanese Emperor's Cup",Shimizu S-Pulse vs Kashima Antlers
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Japanese Emperor's Cup",Yokohama FC vs Yokohama F. Marinos
+#EXTINF:-1 group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Thai League 1",Rasisalai United vs PT Prachuap FC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Sivasspor vs Samsunspor
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Hatta vs Dubai United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ittihad Kalba FC vs Baniyas Club
-https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon
 https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Hajer vs Damac
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Al Masry vs El Gounah
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Greek Cup",AE Kifisias vs Kalamata F.C
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Greek Cup",OFI Crete FC vs Asteras Aktor
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Greek Cup",PAOK Saloniki vs AEL Larisa
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Galatasaray vs Musspor
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
 https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Bournemouth AFC
+https://live2.zktsva.app/live/126492.m3u8
