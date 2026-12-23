@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="EA SPORTS FC Supercup",Inter Milan vs Lazio
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Portuguese Primeria Liga",Sporting CP vs Estoril
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Mexico Liga MX Femenil",Club America Women vs Monterrey Women
+#EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Madura United vs Persita Tangerang
 https://live2.zktsva.app/live/307240.m3u8
@@ -13,8 +9,12 @@ https://live2.zktsva.app/live/432017.m3u8
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Turkish Cup",Bandirmaspor vs Genclerbirligi S.K.
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Japanese Emperor's Cup",Shimizu S-Pulse vs Kashima Antlers
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Japanese Emperor's Cup",Yokohama FC vs Yokohama F. Marinos
 https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Thai League 1",Rasisalai United vs PT Prachuap FC
+https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Turkish Cup",Sivasspor vs Samsunspor
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Hatta vs Dubai United
