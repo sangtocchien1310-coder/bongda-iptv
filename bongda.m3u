@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines
-https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Madura United vs Persita Tangerang
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol
@@ -21,5 +19,7 @@ https://live2.zktsva.app/live/741294.m3u8
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Ittihad Kalba FC vs Baniyas Club
 https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
 https://live2.zktsva.app/live/294335.m3u8
