@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Turkish Cup",Goztepe vs Corum FK
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Al Talaba vs Erbil SC
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Karbala'a vs Diyala
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Ain FC
+#EXTINF:-1 group-title="Chinese Hong Kong Senior Challenge Shield",Tai Po vs Eastern SC
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Trabzonspor vs Sebat Genclikspor
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Albanian Super league",Teuta Durres vs Egnatia
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Turkish Cup",Besiktas JK vs Eskisehirspor
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Ceramica Cleopatra FC vs Al Ahly FC
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Petrojet vs Modern Sport FC
-https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Azerbaijan First Division",PFK Zaqatala vs Shahdagh Qusar
+https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Iraq Stars League",Al Shorta vs Al Quwa Al Jawiya
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Thai League 2",Chainat Hornbill FC vs BEC Tero Sasana
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Vietnam National Champion League",Cong An Ha Noi FC vs Bac Ninh
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Division 1 Group A",Emirates Club vs Dibba Al-Hisn
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Al Dhafra FC
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Division 1 Group A",Al Arabi(UAE) vs Forte Virtus
 https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Al Zawraa SC vs Al Karma
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Bahrain Premier League",Manama Club vs Najma Manama
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Al Wahda(UAE)
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Thai League 1",Buriram United vs True Bangkok United
+https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Bournemouth AFC
 https://live2.zktsva.app/live/126492.m3u8
