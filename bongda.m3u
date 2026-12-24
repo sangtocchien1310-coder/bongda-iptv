@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Liga Portugal 2",CD Tondela vs SL Benfica B
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC
@@ -9,6 +7,8 @@ https://live2.zktsva.app/live/306290.m3u8
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Azerbaijan First Division",Baku Sporting FK vs Cebrayil
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Gaziantep Futbol Kulübü vs Balikesirspor
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Thai League 1",Pattani vs Chonburi FC
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC
