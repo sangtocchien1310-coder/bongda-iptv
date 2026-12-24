@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines
-https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Azerbaijan First Division",Karvan Evlakh vs Sabail FC
@@ -15,6 +13,8 @@ https://live2.zktsva.app/live/294335.m3u8
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR)
 https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Turkish Cup",Ankara Keciorengucu vs Kocaelispor
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC
