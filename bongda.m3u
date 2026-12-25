@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Chinese Hong Kong Senior Challenge Shield",Tai Po vs Eastern SC
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Azerbaijan First Division",PFK Zaqatala vs Shahdagh Qusar
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Iraq Stars League",Al Shorta vs Al Quwa Al Jawiya
@@ -9,6 +7,8 @@ https://live2.zktsva.app/live/301263.m3u8
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 group-title="Vietnam National Champion League",Cong An Ha Noi FC vs Bac Ninh
 https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Ghaz Al Shamal vs Al-Naft SC
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Division 1 Group A",Emirates Club vs Dibba Al-Hisn
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Al Dhafra FC
