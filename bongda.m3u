@@ -1,29 +1,29 @@
 #EXTM3U
-#EXTINF:-1 group-title="Australia A-League",Adelaide United vs Central Coast Mariners
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Liga Portugal 2",GD Chaves vs SCU Torreense
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Thai League 1",Chonburi FC vs Sukhothai FC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Thai League 1",Ratchaburi FC vs Rasisalai United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Thai League 1",Sisaket United vs Pattani
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Italian Serie B",Modena vs Palermo
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Indonesian Super League",Persib Bandung vs PSIM Yogyakarta
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Malaysian Super League",Kuching City FC vs Star City Football Club
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="English Premier League",Coventry City vs Chelsea
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="Italian Serie B",Cremonese vs Ascoli
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Italian Serie B",Mantova vs Padova
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Ghana Premier League",Accra Hearts of Oak vs Ashanti Gold
-https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="English Premier League",Manchester United vs Nottingham Forest
 https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="English Premier League",Manchester United vs Nottingham Forest
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="AFC Champions League Elite",Al Nassr vs Al-Wasl SC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Portuguese Primeria Liga",Santa Clara vs CF Estrela Amadora SAD
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Italian Serie B",Cesena vs Pisa
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Belgian Pro League",Racing Genk vs KVSK Lommel
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Enppi vs Bank El Ahly
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Albanian Super Cup",Egnatia vs FC Dinamo City
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Pyramids FC vs Zamalek SC
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Belgian Pro League",KV Mechelen vs Zulte-Waregem
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Italian Serie B",Sampdoria vs Hellas Verona
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Australia A-League",Sydney FC vs Macarthur FC
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Borneo FC Samarinda vs Madura United
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Jandal vs Al Ula FC
+https://live2.zktsva.app/live/304565.m3u8
