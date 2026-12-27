@@ -1,29 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Premier League",Manchester United vs Nottingham Forest
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="English Premier League",Manchester United vs Nottingham Forest
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 group-title="AFC Champions League Elite",Al Nassr vs Al-Wasl SC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Portuguese Primeria Liga",Santa Clara vs CF Estrela Amadora SAD
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Italian Serie B",Cesena vs Pisa
+#EXTINF:-1 group-title="Liga Portugal 2",SC Farense vs Portimonense SC
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Belgian Pro League",Racing Genk vs KVSK Lommel
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Enppi vs Bank El Ahly
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Albanian Super Cup",Egnatia vs FC Dinamo City
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Pyramids FC vs Zamalek SC
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Belgian Pro League",KV Mechelen vs Zulte-Waregem
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Italian Serie B",Sampdoria vs Hellas Verona
-https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Australia W-League",WS Wanderers Women vs Canberra United Women
+https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 group-title="Australia A-League",Sydney FC vs Macarthur FC
 https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Indonesian Super League",Arema FC vs Persita Tangerang
+https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Indonesian Super League",Borneo FC Samarinda vs Madura United
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Jandal vs Al Ula FC
 https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Tai vs Al Jeel
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Anwar Club vs Al-Raed SFC
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",El Gounah vs Ghazl El Mahallah
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Olympic El Qanal vs Petrojet
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Nasr Dubai
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid)
+https://live2.zktsva.app/live/795819.m3u8
