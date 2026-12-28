@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Liga Portugal 2",SC Farense vs Portimonense SC
-https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Australia W-League",WS Wanderers Women vs Canberra United Women
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 group-title="Australia A-League",Sydney FC vs Macarthur FC
@@ -19,6 +17,8 @@ https://live2.zktsva.app/live/289650.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Egyptian Premier League",Olympic El Qanal vs Petrojet
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Portuguese Primeria Liga",Gil Vicente vs FC Arouca
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Nasr Dubai
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid)
