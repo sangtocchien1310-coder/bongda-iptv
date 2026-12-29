@@ -1,29 +1,29 @@
 #EXTM3U
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA)
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Orobah FC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Dubai United vs Khor Fakkan SSC
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Nasr Dubai
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid)
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Algerian Ligue Professionnelle 1",CR Temouchent vs USM Alger
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Wrexham vs Blackburn Rovers
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Portuguese Primeria Liga",Casa Pia AC vs FC Famalicao
 https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Wrexham vs Blackburn Rovers
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Liga Portugal 2",Penafiel vs Amarante
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",Modern Sport FC vs Al Masry
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Egyptian Premier League",ZED FC vs Smouha SC
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="English Premier League",Hull City vs Leeds United
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="English Premier League",Tottenham Hotspur vs Brighton Hove Albion
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Burnley vs Lincoln City
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Derby County vs Sheffield United
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="English Football League Championship",Watford vs Wolverhampton Wanderers
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="English Premier League",Everton vs Manchester City
 https://live2.zktsva.app/live/097815.m3u8
 #EXTINF:-1 group-title="Iraq Stars League",Al-Mina'a SC vs Al Shorta
 https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Baniyas Club
+https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Hilal
 https://live2.zktsva.app/live/126492.m3u8
