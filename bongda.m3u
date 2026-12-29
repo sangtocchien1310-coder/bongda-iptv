@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="International Friendly",China U20 Women vs Vietnam U23 Women
-https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA)
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Orobah FC
@@ -17,13 +13,17 @@ https://live2.zktsva.app/live/795819.m3u8
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Al Talaba vs Mosul FC
-https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman
+https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Algerian Ligue Professionnelle 1",CR Temouchent vs USM Alger
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="English Football League Championship",Wrexham vs Blackburn Rovers
-https://live2.zktsva.app/live/289650.m3u8
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Portuguese Primeria Liga",Casa Pia AC vs FC Famalicao
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="English Premier League",Everton vs Manchester City
 https://live2.zktsva.app/live/097815.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Al-Mina'a SC vs Al Shorta
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Hilal
+https://live2.zktsva.app/live/126492.m3u8
