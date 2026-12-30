@@ -1,29 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="Saudi Arabia Division 1",Al-Adalah vs Al Zulfi
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Baniyas Club
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Jordan Premier League",Al-Faisaly Amman vs Al-Salt
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Al Quwa Al Jawiya vs Al Jolan SC
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Newroz SC(IRQ) vs Erbil SC
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="Liga Portugal 2",SL Benfica B vs Sporting CP B
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="English Premier League",Fulham vs Arsenal
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="English Premier League",Manchester United vs Sunderland
-https://live2.zktsva.app/live/097815.m3u8
-#EXTINF:-1 group-title="English Premier League",Coventry City vs Brentford
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Scottish Premiership",Dundee United vs Celtic FC
-https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="English Premier League",Aston Villa vs Liverpool
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="English Premier League",Ipswich Town vs Chelsea
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Portuguese Primeria Liga",Estoril vs Alverca
 https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Costa Rica Primera Division",CS Cartagines vs Deportivo Saprissa
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Australia W-League",Central Coast Mariners Women vs Melbourne City Women
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Australia A-League",Central Coast Mariners vs Melbourne City
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Portuguese Cup",FC Felgueiras vs CF Estrela Amadora SAD
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Al Karkh vs Zakho SC
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Duhok SC vs Al-Kahraba Club
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Saudi Professional League",Al Ettifaq vs Al Fayha
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Iraq Stars League",Naft Missan vs Karbala'a
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Chinese Hong Kong Premier League",North District vs Eastern SC
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Hilal
 https://live2.zktsva.app/live/126492.m3u8
