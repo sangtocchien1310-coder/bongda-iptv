@@ -1,25 +1,27 @@
 #EXTM3U
-#EXTINF:-1 group-title="English Football League Championship",Millwall vs Wolverhampton Wanderers
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Abha vs Al Fateh
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Iraq Stars League",Ghaz Al Shamal vs Diyala
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Neom SC vs Al Ahli SC
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Birmingham City vs Portsmouth
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Bristol City vs West Ham United
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Derby County vs Blackburn Rovers
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Middlesbrough vs Preston North End
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="English Football League Championship",Norwich City vs Lincoln City
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 group-title="English Football League Championship",West Bromwich Albion vs Stoke City
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Hilal
+#EXTINF:-1 group-title="English Premier League",Leeds United vs Everton
 https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 group-title="Saudi Professional League",Al Nassr vs Al Hilal
+#EXTINF:-1 group-title="Australia A-League",Wellington Phoenix vs Newcastle Jets
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Australia W-League",Sydney FC Women vs Brisbane Roar Women
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Australia W-League",Canberra United Women vs Melbourne Victory Women
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Chinese Hong Kong Premier League",Eastern District vs Lee Man
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Australia W-League",WS Wanderers Women vs Adelaide United Women
 https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Myanmar Professional League",Shan United vs Yangon City
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Italian Campionato Primavera 1",Juventus Youth vs Bologna U20
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Italian Campionato Primavera 1",Lecce U20 vs Empoli Youth
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Vietnam National Cup",Song Lam Nghe An vs PVF-CAND FC
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Vietnam National Cup",Thep Xanh Nam Dinh FC vs Xuan Thien Phu Tho
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Italian Serie A",Cagliari vs Genoa
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="French Ligue 1",RC Lens vs Paris Saint Germain
+https://live2.zktsva.app/live/304565.m3u8
